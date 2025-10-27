@@ -1,0 +1,6 @@
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\bin\Debug\ShapeFactory.dll
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\bin\Debug\ShapeFactory.pdb
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\obj\Debug\ShapeFactory.csproj.AssemblyReference.cache
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\obj\Debug\ShapeFactory.csproj.CoreCompileInputs.cache
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\obj\Debug\ShapeFactory.dll
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory\obj\Debug\ShapeFactory.pdb

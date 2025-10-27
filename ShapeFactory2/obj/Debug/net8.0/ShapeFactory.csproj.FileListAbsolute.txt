@@ -1,0 +1,11 @@
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\bin\Debug\net8.0\ShapeFactory.deps.json
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\bin\Debug\net8.0\ShapeFactory.dll
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\bin\Debug\net8.0\ShapeFactory.pdb
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.AssemblyInfoInputs.cache
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.AssemblyInfo.cs
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.csproj.CoreCompileInputs.cache
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.dll
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\refint\ShapeFactory.dll
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ShapeFactory.pdb
+C:\Users\30128198\Documents\GitHub\OODT_ShapeFactory\ShapeFactory2\obj\Debug\net8.0\ref\ShapeFactory.dll
